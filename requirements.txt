@@ -1,0 +1,10 @@
+networkx==3.6.1
+nltk==3.10.3
+numpy==2.4.6
+ordered-set==4.1.0
+owlready2==0.51
+rdflib==7.6.0
+scikit-learn==1.9.1
+torch==2.6.0+cu124
+tqdm==4.70.1
+transformers==4.56.2
